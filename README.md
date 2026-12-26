@@ -2,9 +2,7 @@
 
 Nisse is a light theme with cream paper, spruce blue and the crimson of a red hat. Its watercolor wallpaper shows a nisse, the small guardian of Norwegian farms, in a winter forest.
 
-[![The Nisse wallpaper on paper, with eight colors of the theme](screenshots/nisse.webp)](screenshots/nisse.mp4)
-
-[Watch the theme in motion](screenshots/nisse.mp4)
+![The Nisse wallpaper on paper, with eight colors of the theme](screenshots/nisse.webp)
 
 ## Install
 
